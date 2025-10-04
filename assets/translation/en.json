@@ -1,0 +1,28 @@
+{
+   "Slides": [
+      {
+         "id":"1",
+         "title":"Create Your Notes & Share\nWith your team",
+         "subtitle":"Easily create and share notes with your team members in real-time."
+
+      },
+      {
+         "id":"2",
+         "title":"Organize Your Notes\nEffortlessly",
+         "subtitle":"Keep your notes organized with tags, folders, and search functionality."
+
+      },
+      {
+         "id":"3",
+         "title":"Access Your Notes\nAnywhere, Anytime",
+         "subtitle":"Sync your notes across all devices and access them on the go."
+
+      },
+      {
+         "id":"4",
+         "title":"Collaborate Seamlessly\nWith Your Team",
+         "subtitle":"Team collaboration made easy with shared workspaces and comments."
+
+      }
+   ]
+}
